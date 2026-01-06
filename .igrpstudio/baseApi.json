@@ -1,0 +1,14 @@
+{
+  "type": "springboot",
+  "name": "demo",
+  "group": "cv.nosi",
+  "artifact": "demo",
+  "packageName": "demo",
+  "database": "Postgresql",
+  "description": "Demo Spring Boot Application for Departments Management",
+  "projectStructureStyle": "technical",
+  "enableObservability": false,
+  "enableEntityRevision": false,
+  "version": "0.2.0-beta.7",
+  "enableGraalVm": false
+}

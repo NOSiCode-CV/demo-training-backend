@@ -1,0 +1,167 @@
+{
+  "type": "controller",
+  "name": "Department",
+  "module": "departament",
+  "description": "Department Resource",
+  "basePath": "api",
+  "actions": [
+    {
+      "actionName": "createDepartment",
+      "path": "departments",
+      "method": "POST",
+      "requestBody": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "collectionType": "none",
+              "name": "data",
+              "type": "DepartmentCreateRequest",
+              "objectType": "dto",
+              "module": "departament"
+            }
+          }
+        }
+      },
+      "responses": {
+        "200": {
+          "name": "OK",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "DepartmentResponse",
+                "objectType": "dto",
+                "name": "data",
+                "collectionType": "none",
+                "module": "departament"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "actionName": "getDepartments",
+      "path": "departments",
+      "method": "GET",
+      "responses": {
+        "200": {
+          "name": "OK",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "DepartmentListResponse",
+                "objectType": "dto",
+                "name": "data",
+                "collectionType": "pageable",
+                "module": "departament"
+              }
+            }
+          }
+        }
+      },
+      "requestParams": [
+        {
+          "type": "string",
+          "name": "name",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "actionName": "getDepartmentById",
+      "path": "departments/{id}",
+      "method": "GET",
+      "responses": {
+        "200": {
+          "name": "OK",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "DepartmentResponse",
+                "objectType": "dto",
+                "name": "data",
+                "collectionType": "none",
+                "module": "departament"
+              }
+            }
+          }
+        }
+      },
+      "pathVariables": [
+        {
+          "name": "id",
+          "type": "integer",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "actionName": "updateDepartment",
+      "path": "departments/{id}",
+      "method": "PUT",
+      "requestBody": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "type": "DepartmentUpdateRequest",
+              "collectionType": "none",
+              "name": "data",
+              "objectType": "dto",
+              "module": "departament"
+            }
+          }
+        }
+      },
+      "responses": {
+        "200": {
+          "name": "OK",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "DepartmentResponse",
+                "objectType": "dto",
+                "name": "data",
+                "collectionType": "none",
+                "module": "departament"
+              }
+            }
+          }
+        }
+      },
+      "pathVariables": [
+        {
+          "name": "id",
+          "type": "integer",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "actionName": "deleteDepartment",
+      "path": "departments/{id}",
+      "method": "DELETE",
+      "responses": {
+        "204": {
+          "name": "OK",
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "string",
+                "name": "data",
+                "collectionType": "none"
+              }
+            }
+          }
+        }
+      },
+      "pathVariables": [
+        {
+          "name": "id",
+          "type": "integer",
+          "isRequired": true
+        }
+      ]
+    }
+  ],
+  "id": "md8ydw52hv-getDepartments"
+}
